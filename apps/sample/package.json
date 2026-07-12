@@ -1,0 +1,8 @@
+{
+  "name": "@front-web/sample",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "@front-web/sample-src": "workspace:*"
+  }
+}
